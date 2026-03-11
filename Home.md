@@ -125,7 +125,6 @@ The project was built using the following technologies:
 
 **Libraries**
 
-* Leaflet (for mapping features)
 * JSON datasets for housing statistics
 
 **Hosting**
@@ -165,7 +164,7 @@ This means that **8783 apartments in Zürich in 1980 match these characteristics
 ## Project Structure
 
 ```
-project
+src
 │
 ├── index.html
 ├── search.html
@@ -200,6 +199,10 @@ project
 1. Clone the repository
 2. Open the project folder
 3. Open **index.html** in a browser
+
+### OR
+
+Go on: https://melihyasar25.github.io/SwissMietwohnungenStatistic/
 
 Because the application uses JSON files, it is recommended to use a **local server**.
 
