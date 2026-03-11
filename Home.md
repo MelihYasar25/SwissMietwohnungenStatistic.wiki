@@ -14,9 +14,9 @@ The goal of the project is to provide an **interactive data exploration tool** w
 
 This project was created by:
 
-* **melih.yasar@online.gibz.ch**
-* **Nikola**
-* **Ben**
+* **myasar@online.gibz.ch**
+* **nmatic@online.gibz.ch**
+* **bbirrer2@online.gibz.ch**
 
 ---
 
