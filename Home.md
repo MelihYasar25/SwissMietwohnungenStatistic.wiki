@@ -223,3 +223,6 @@ The **Swiss Rental Housing Statistics Explorer** demonstrates how statistical ho
 The project allows users to explore rental housing trends in Switzerland through filtering, comparisons, and interactive tools.
 
 ---
+
+© 2026 GIBZ  
+Created by **Melih · Nikola · Ben**
